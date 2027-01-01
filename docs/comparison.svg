@@ -1,0 +1,40 @@
+<svg width="1140" height="374" viewBox="0 0 1140 374" fill="none" xmlns="http://www.w3.org/2000/svg">
+<title>At 28 seconds the display shows 12,480 in both runs. Only the right run has a gap.</title>
+<rect width="1140" height="374" fill="#10262e" rx="16"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<g transform="translate(20,18)">
+ <rect width="538" height="308" rx="14" fill="#192f39"/>
+ <text x="29" y="39" font-size="21" font-weight="bold" fill="#fb896e">Line stop</text>
+ <text x="504" y="39" text-anchor="end" font-size="16" fill="#c6d9db">00:28</text>
+ <text x="28" y="85" fill="white" font-size="36" font-weight="bold">12,480</text>
+ <text x="167" y="82" font-size="17" fill="#c6d9db">displayed</text>
+ <path d="M30 116H506M30 155H506M30 194H506M30 233H506" stroke="#394e57" stroke-dasharray="4 5"/>
+ <path d="M285 108V234" stroke="#adc2ca" stroke-dasharray="3 4"/>
+ <polyline points="30,222 47,217.5 64,213 81,208.5 98,204 115,199.5 132,195 149,190.5 166,186 183,181.5 200,177 217,172.5 234,168 251,163.5 268,159 285,154.5 302,154.5 319,154.5 336,154.5 353,154.5 370,154.5 387,154.5 404,154.5 421,154.5 438,154.5 455,154.5 472,154.5 489,154.5 506,154.5" fill="none" stroke="#59d9b8" stroke-width="6" stroke-dasharray="none"/><circle cx="506" cy="154.5" r="5" fill="#59d9b8"/>
+ <polyline points="30,222 47,217.5 64,213 81,208.5 98,204 115,199.5 132,195 149,190.5 166,186 183,181.5 200,177 217,172.5 234,168 251,163.5 268,159 285,154.5 302,154.5 319,154.5 336,154.5 353,154.5 370,154.5 387,154.5 404,154.5 421,154.5 438,154.5 455,154.5 472,154.5 489,154.5 506,154.5" fill="none" stroke="#83a9ff" stroke-width="3.5" stroke-dasharray="7 5"/><circle cx="506" cy="154.5" r="5" fill="#83a9ff"/>
+ <g font-size="15" fill="#b9c9d2"><text x="28" y="250">0 s</text>
+ <text x="285" y="250" text-anchor="middle">15 s</text><text x="507" y="250" text-anchor="end">28 s</text></g>
+ <text x="28" y="286" font-size="17" fill="white">Primary age: 0 s</text>
+ <text x="507" y="286" font-size="17" text-anchor="end" fill="#59d9b8">Independent: 12,480</text>
+</g>
+<g transform="translate(582,18)">
+ <rect width="538" height="308" rx="14" fill="#192f39"/>
+ <text x="29" y="39" font-size="21" font-weight="bold" fill="#ffc26c">Collector outage</text>
+ <text x="504" y="39" text-anchor="end" font-size="16" fill="#c6d9db">00:28</text>
+ <text x="28" y="85" fill="white" font-size="36" font-weight="bold">12,480</text>
+ <text x="167" y="82" font-size="17" fill="#c6d9db">displayed</text>
+ <path d="M30 116H506M30 155H506M30 194H506M30 233H506" stroke="#394e57" stroke-dasharray="4 5"/>
+ <path d="M285 108V234" stroke="#adc2ca" stroke-dasharray="3 4"/>
+ <polyline points="30,222 47,217.5 64,213 81,208.5 98,204 115,199.5 132,195 149,190.5 166,186 183,181.5 200,177 217,172.5 234,168 251,163.5 268,159 285,154.5 302,150 319,145.5 336,141 353,136.5 370,132 387,127.5 404,123 421,118.5 438,114 455,109.5 472,105 489,100.5 506,96" fill="none" stroke="#59d9b8" stroke-width="6" stroke-dasharray="none"/><circle cx="506" cy="96" r="5" fill="#59d9b8"/>
+ <polyline points="30,222 47,217.5 64,213 81,208.5 98,204 115,199.5 132,195 149,190.5 166,186 183,181.5 200,177 217,172.5 234,168 251,163.5 268,159 285,154.5" fill="none" stroke="#83a9ff" stroke-width="3.5" stroke-dasharray="7 5"/><circle cx="285" cy="154.5" r="5" fill="#83a9ff"/>
+ <g font-size="15" fill="#b9c9d2"><text x="28" y="250">0 s</text>
+ <text x="285" y="250" text-anchor="middle">15 s</text><text x="507" y="250" text-anchor="end">28 s</text></g>
+ <text x="28" y="286" font-size="17" fill="white">Primary age: 13 s</text>
+ <text x="507" y="286" font-size="17" text-anchor="end" fill="#59d9b8">Independent: 12,493</text>
+</g>
+<path d="M32 349h30" stroke="#83a9ff" stroke-width="4" stroke-dasharray="7 4"/>
+<path d="M285 349h30" stroke="#59d9b8" stroke-width="5"/>
+<g font-size="16" fill="#d0dde1">
+<text x="74" y="355">Primary samples</text><text x="327" y="355">Independent samples</text>
+<text x="1111" y="355" text-anchor="end">LINEWATCH   /   PACK 04   ·   SIMULATED</text>
+</g></g></svg>
