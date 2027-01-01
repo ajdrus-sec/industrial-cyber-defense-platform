@@ -1,0 +1,28 @@
+name: Replay checks
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    strategy:
+      matrix:
+        python: ['3.10', '3.13']
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Check stored evidence and rule boundaries
+        run: python -m unittest -v
+      - name: Rebuild and compare tracked artifacts
+        run: |
+          python lab.py --build
+          git diff --exit-code -- index.html examples
+          python lab.py --csv examples/loss.csv
